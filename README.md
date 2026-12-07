@@ -32,7 +32,7 @@ CrossfireGG operates as an open-registration Tier-2 structured competition. **Se
 - **Teams:** 68 Teams (60 Group Stage Teams + 8 top-seeded teams receiving a Playoff bye, all determined through open registration)
 - **Entry Fee:** $200 per team
 - **Payment:** $200 per team, due immediately after registration submission
-- **Prize Pool:** **Scales with the number of registered teams** — $5,000 at 32–47 teams, $7,500 at 48–67 teams, $10,000 at the full 68-team field. See [Prize Pool](#prize-pool)
+- **Prize Pool:** **Scales with the number of registered teams** — $5,000 at 32–47 teams, $7,500 at 48–67 teams, $12,000 paid across six placements at the full 68-team field. See [Prize Pool](#prize-pool)
 - **Registration Opens:** December 21, 2026, 8:00 PM EST
 - **Registration Closes:** January 3, 2027, or earlier if all 68 slots are filled first
 
@@ -42,16 +42,29 @@ CrossfireGG operates as an open-registration Tier-2 structured competition. **Se
 
 **The Season 8 prize pool scales with the number of teams that complete registration and payment.** The tier is locked in when registration closes and is announced before Group Stage Round 1.
 
-| Registered Teams | Prize Pool | 1st | 2nd | 3rd |
-|------------------|-----------|-----|-----|-----|
-| 32 – 47 | **$5,000 USD** | $3,000 | $1,500 | $500 |
-| 48 – 67 | **$7,500 USD** | $4,500 | $2,250 | $750 |
-| 68 (full field) | **$10,000 USD** | $6,000 | $3,000 | $1,000 |
+| Registered Teams | Prize Pool | Distribution |
+|------------------|-----------|--------------|
+| 32 – 47 | **$5,000 USD** | Top 3, 60/30/10 — $3,000 / $1,500 / $500 |
+| 48 – 67 | **$7,500 USD** | Top 3, 60/30/10 — $4,500 / $2,250 / $750 |
+| 68 (full field) | **$12,000 USD** | Top 6 — see below |
 
-- A team count that falls between tiers is paid at the lower tier it reached — 50 registered teams pay out at the $7,500 tier. The full **$10,000** requires a complete **68-team** field.
+### Full 68-Team Field — $12,000 Distribution
+
+When the complete 68-team field registers, the prize pool is paid across six placements:
+
+| Placement | Payout |
+|-----------|--------|
+| 1st | **$6,500** |
+| 2nd | $3,000 |
+| 3rd | $1,500 |
+| 4th | $500 |
+| 5th–6th | $250 each |
+| **Total** | **$12,000** |
+
+- A team count that falls between tiers is paid at the lower tier it reached — 50 registered teams pay out at the $7,500 tier. The full **$12,000** requires a complete **68-team** field.
 - The prize pool **does not decrease** after the tier is locked in. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
 - If fewer than 32 teams complete registration, the prize pool will be announced by administration before Group Stage Round 1.
-- Every tier uses the same **60% / 30% / 10%** split across 1st, 2nd, and 3rd place.
+- The $5,000 and $7,500 tiers use a **60% / 30% / 10%** split across the top three. The full-field $12,000 tier uses the six-placement table above instead.
 
 Full prize terms, including payout method and timelines, are in [Rules.md, Section 9](Rules.md#9-prizes).
 
@@ -268,7 +281,7 @@ Teams are seeded based on their standing in the VRS Leaderboard (Americas), usin
 
 ### Map Veto Timing
 
-- **Map vetoes must start one hour before the scheduled match time.** If a team is not present, maps will be banned and picked at random on that team's behalf
+- **Map vetoes must start 30 minutes before the scheduled match time.** If a team is not present, maps will be banned and picked at random on that team's behalf
 
 ### Reschedule Cutoff
 
@@ -320,8 +333,8 @@ Entry fee, platform, and match structure (BO3 throughout, BO5 Grand Final) are *
 
 ### Prize Pool
 
-- **Season 7:** flat $10,000 regardless of how many teams registered.
-- **Season 8:** the prize pool **scales with the number of registered teams** — $5,000 at 32–47, $7,500 at 48–67, and the full $10,000 at a complete 68-team field — locked in at registration close and never reduced afterward. The 60/30/10 split across the top three places is unchanged.
+- **Season 7:** flat $10,000 regardless of how many teams registered, paid to the top three.
+- **Season 8:** the prize pool **scales with the number of registered teams** — $5,000 at 32–47, $7,500 at 48–67, and **$12,000** at a complete 68-team field — locked in at registration close and never reduced afterward. The full-field tier also pays **six placements** instead of three, down to 5th–6th at $250 each.
 
 ### Group Stage Scheduling
 
@@ -339,7 +352,7 @@ Entry fee, platform, and match structure (BO3 throughout, BO5 Grand Final) are *
 
 ### Match Procedure
 
-- **New for Season 8:** **map vetoes must start one hour before the scheduled match time**, with random bans and picks applied for any team that fails to appear.
+- **New for Season 8:** **map vetoes must start 30 minutes before the scheduled match time**, with random bans and picks applied for any team that fails to appear.
 - **New for Season 8:** **no reschedule requests within five hours of the scheduled match start time**.
 
 ---

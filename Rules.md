@@ -112,7 +112,7 @@
 
 * 2.1.1 **Tournament Type:** Tier 2, VRS-aligned, structured to maintain VRS competitive integrity.
 * 2.1.2 **Total Teams:** Up to 68 (60 Group Stage + 8 top-seeded teams receiving a Playoff bye, all via open registration, not invitation).
-* 2.1.3 **Prize Pool:** Scales with the number of registered teams, up to **$10,000 USD**; see Section 9.1.
+* 2.1.3 **Prize Pool:** Scales with the number of registered teams, up to **$12,000 USD** at a full 68-team field; see Section 9.1.
 * 2.1.4 **Platform:** All matches hosted on FACEIT.
 * 2.1.5 **Server Region:** North America (United States).
 
@@ -206,7 +206,7 @@
 
 ### 3.3 Match Settings
 
-* 3.3.1 **Freeze Time:** 15 seconds.
+* 3.3.1 **Freeze Time:** 20 seconds.
 * 3.3.2 **Round Time:** 1:55 minutes.
 * 3.3.3 **Regulation Start Money:** $800.
 * 3.3.4 **Match Format:** MR12/3.
@@ -215,7 +215,7 @@
 ### 3.4 Map Veto
 
 * 3.4.1 **BO3 Veto Format:** A removes → B removes → A picks → B picks → A removes → B removes → Decider.
-* 3.4.2 **Map vetoes are required to start one hour before the scheduled match time.** Failure to attend will result in maps being banned and picked at random for the team or teams not present.
+* 3.4.2 **Map vetoes are required to start 30 minutes before the scheduled match time.** Failure to attend will result in maps being banned and picked at random for the team or teams not present.
 * 3.4.3 **BO5 Grand Final Veto Format:** A removes → B removes → A picks → B picks → A picks → B picks → Remaining map.
 * 3.4.4 In the Grand Final, the remaining unpicked map is awarded to the **Upper Bracket winner as its automatic map advantage**. This map is **not played**.
 * 3.4.5 The Upper Bracket winner begins the Grand Final with a **1–0 series lead**. The four picked maps are played in the order selected, and the first team to reach **3 total map wins**, including the awarded map advantage, wins the Grand Final.
@@ -255,7 +255,7 @@
 * 4.3.1 Teams must have **5 players on server within 15 minutes** of scheduled start time.
 * 4.3.2 Failure to field 5 players results in **forfeit**.
 * 4.3.3 **Forfeit Rule:** Any match not played within the scheduled round window without approved rescheduling will be recorded as a **forfeit loss**.
-* 4.3.4 Failure to attend the map veto one hour before the scheduled match time results in random bans and picks on that team's behalf; see Section 3.4.2.
+* 4.3.4 Failure to attend the map veto 30 minutes before the scheduled match time results in random bans and picks on that team's behalf; see Section 3.4.2.
 
 ---
 
@@ -410,17 +410,28 @@
 
 * 9.1.1 **The Season 8 prize pool scales with the number of teams that complete registration and payment.** The tier is locked in when registration closes and is announced before Group Stage Round 1.
 
-  | Registered Teams | Prize Pool | 1st | 2nd | 3rd |
-  |------------------|-----------|-----|-----|-----|
-  | 32 – 47 | **$5,000 USD** | $3,000 | $1,500 | $500 |
-  | 48 – 67 | **$7,500 USD** | $4,500 | $2,250 | $750 |
-  | 68 (full field) | **$10,000 USD** | $6,000 | $3,000 | $1,000 |
+  | Registered Teams | Prize Pool | Distribution |
+  |------------------|-----------|--------------|
+  | 32 – 47 | **$5,000 USD** | Top 3, 60/30/10 — $3,000 / $1,500 / $500 |
+  | 48 – 67 | **$7,500 USD** | Top 3, 60/30/10 — $4,500 / $2,250 / $750 |
+  | 68 (full field) | **$12,000 USD** | Top 6 — see Section 9.1.2 |
 
-* 9.1.2 A team count that falls between tiers is paid at the lower tier it reached. For example, 50 registered teams pay out at the $7,500 tier. The full **$10,000** prize pool requires a complete **68-team** field.
-* 9.1.3 The prize pool does not decrease after the tier is locked in. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
-* 9.1.4 If fewer than 32 teams complete registration, Crossfire administration will announce the prize pool before Group Stage Round 1.
-* 9.1.5 Every tier is distributed on the same **60% / 30% / 10%** split across 1st, 2nd, and 3rd place.
-* 9.1.6 Final prize distribution will be published with the final brackets.
+* 9.1.2 **Full 68-team field distribution.** When the complete 68-team field registers, the **$12,000** prize pool is paid across six placements:
+
+  | Placement | Payout |
+  |-----------|--------|
+  | 1st | **$6,500** |
+  | 2nd | $3,000 |
+  | 3rd | $1,500 |
+  | 4th | $500 |
+  | 5th–6th | $250 each |
+  | **Total** | **$12,000** |
+
+* 9.1.3 A team count that falls between tiers is paid at the lower tier it reached. For example, 50 registered teams pay out at the $7,500 tier. The full **$12,000** prize pool requires a complete **68-team** field.
+* 9.1.4 The prize pool does not decrease after the tier is locked in. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
+* 9.1.5 If fewer than 32 teams complete registration, Crossfire administration will announce the prize pool before Group Stage Round 1.
+* 9.1.6 The **$5,000** and **$7,500** tiers are distributed on a **60% / 30% / 10%** split across 1st, 2nd, and 3rd place. The full-field **$12,000** tier uses the six-placement distribution in Section 9.1.2 instead.
+* 9.1.7 Final prize distribution will be published with the final brackets.
 
 ### 9.2 Prize Distribution
 
@@ -440,7 +451,7 @@
 A: Up to 68 teams. The top 8 VRS-seeded teams bye directly to the Playoffs; the remaining 60 are drawn into **12 groups of 5**. Each group plays a round-robin across five rounds, so every team plays four matches and sits out one round. The top 2 from each group advance, joining the 8 bye teams for a 32-team double-elimination bracket.
 
 **Q: How big is the prize pool?**  
-A: It scales with the number of registered teams: **$5,000** at 32–47 teams, **$7,500** at 48–67 teams, and the full **$10,000** at a complete 68-team field, each split 60/30/10 across the top three. The tier locks in when registration closes and does not go down afterward; see Section 9.1.
+A: It scales with the number of registered teams: **$5,000** at 32–47 teams, **$7,500** at 48–67 teams, and **$12,000** at a complete 68-team field. The two lower tiers split 60/30/10 across the top three; the full-field tier pays six placements — $6,500 / $3,000 / $1,500 / $500 / $250 / $250. The tier locks in when registration closes and does not go down afterward; see Section 9.1.
 
 **Q: When do we have to play our group matches?**  
 A: Any time during the Group Stage window, January 6 – January 22, 2027. If you and your opponent cannot agree on a time, the match is played on the default day for its round (Jan 7, Jan 10, Jan 13, Jan 16, Jan 19 at 8:00 PM EST). Matches blocked by another event can move to the makeup days, January 21–22, with admin approval. Everything must be done by the end of January 22.
@@ -458,7 +469,7 @@ A: VRS-matched teams are seeded first, based on the fixed Valve Regional Standin
 A: By North American league division in the order **ECL > Advanced > Main > Intermediate > Open9-10 > Open1-8 > New Team**, followed by league win/loss record and documented competitive results; see Section 2.4.
 
 **Q: When do we do the map veto?**  
-A: The veto must start **one hour before** the scheduled match time. If your team is not there, maps are banned and picked at random on your behalf; see Section 3.4.2.
+A: The veto must start **30 minutes before** the scheduled match time. If your team is not there, maps are banned and picked at random on your behalf; see Section 3.4.2.
 
 **Q: How late can we ask for a reschedule?**  
 A: No later than **five hours before** the scheduled match start time. Requests inside that five-hour window are not permitted; see Section 4.2.4.

@@ -268,7 +268,7 @@ The VRS (Valve Regional Standings) leaderboard is the official ranking system us
 
 ### Prize Pool Tier
 
-The Season 8 prize pool scales with the number of registered teams — $5,000 at 32–47, $7,500 at 48–67, and the full $10,000 at a complete 68-team field. The tier is locked in at registration close and announced before Round 1. See [Prize Pool](README.md#prize-pool).
+The Season 8 prize pool scales with the number of registered teams — $5,000 at 32–47, $7,500 at 48–67, and $12,000 at a complete 68-team field, which pays six placements rather than three. The tier is locked in at registration close and announced before Round 1. See [Prize Pool](README.md#prize-pool).
 
 ### Team Status Updates
 
