@@ -3,8 +3,8 @@
 **Crossfire GG, Season 8**  
 **Region:** North America  
 **Format:** Online Tier 2 CS2 Tournament (VRS-aligned)  
-**Dates:** January 6 – February 28, 2027  
-**Last Updated:** 12/06/2026
+**Dates:** January 11 – February 28, 2027  
+**Last Updated:** 12/07/2026
 
 ---
 
@@ -20,6 +20,7 @@
    - [2.2 Group Stage](#22-group-stage)
    - [2.3 Playoff Stage](#23-playoff-stage)
    - [2.4 Seeding and VRS](#24-seeding-and-vrs)
+   - [2.5 Playoff Seeding](#25-playoff-seeding)
 3. [Online Match Rules](#3-online-match-rules)
    - [3.1 Platform Requirements](#31-platform-requirements)
    - [3.2 Anti-Cheat](#32-anti-cheat)
@@ -120,13 +121,17 @@
 
 * 2.2.1 **Format:** 12 Groups × 5 Teams (60 teams in group stage).
 * 2.2.2 **Match Type:** Round-Robin, Best-of-3 (BO3). Each team plays four matches.
-* 2.2.3 **Duration:** Wednesday, January 6 – Friday, January 22, 2027.
-* 2.2.4 **Open Scheduling:** Teams may play each group match at any time during the Group Stage window. If the two teams cannot agree on a time, the match is played on its default day:
-  * Round 1: Thursday, January 7.
-  * Round 2: Sunday, January 10.
-  * Round 3: Wednesday, January 13.
-  * Round 4: Saturday, January 16.
-  * Round 5: Tuesday, January 19.
+* 2.2.3 **Duration:** Monday, January 11 – Monday, January 25, 2027.
+* 2.2.4 **Open Scheduling:** Teams may play each group match at any time during the Group Stage window. If the two teams cannot agree on a time, the match is played on the default day for its round:
+
+  | Round | Window | Default Day |
+  |-------|--------|-------------|
+  | Round 1 | Monday, January 11 – Wednesday, January 13 | Tuesday, January 12 |
+  | Round 2 | Thursday, January 14 – Saturday, January 16 | Friday, January 15 |
+  | Round 3 | Sunday, January 17 – Tuesday, January 19 | Monday, January 18 |
+  | Round 4 | Wednesday, January 20 – Friday, January 22 | Thursday, January 21 |
+  | Round 5 | Saturday, January 23 – Monday, January 25 | Sunday, January 24 |
+
   * **Default Match Time:** 8:00 PM EST.
 * 2.2.5 **Bye Rounds:** Groups contain five teams, so each team sits out exactly one of the five rounds. The round-robin rotation below is applied to each group's five seed positions:
 
@@ -138,41 +143,43 @@
   | Round 4 | 5 v 3, 1 v 2 | Seed 4 |
   | Round 5 | 3 v 1, 4 v 5 | Seed 2 |
 
-* 2.2.6 **Group Makeup Days:** If a group match cannot be played in its round window because of another event or a conflict, it may be moved to **Thursday, January 21** or **Friday, January 22** with admin approval. Every group match must be finished by the end of **Friday, January 22**.
-* 2.2.7 **No-Game Day:** **Saturday, January 23** is a no-game day, used to finalize group standings and Playoff seeding. No group or Playoff matches are played on this date.
+* 2.2.6 **Completion Deadline:** Every group match must be finished by the end of **Monday, January 25, 2027**. A match that cannot be played inside its own round window may be moved to any later date inside the Group Stage window with admin approval, up to that deadline.
+* 2.2.7 **Seeding Day:** **Tuesday, January 26** is a no-game day, used to finalize group standings and Playoff seeding. No group or Playoff matches are played on this date. Final standings, Playoff seeds and the bracket are published within **24 hours** of the Group Stage ending; see Section 2.5.
 * 2.2.8 **Advancement:** Top 2 teams from each group advance to Playoffs (24 teams).
-* 2.2.9 **Tiebreakers:** Head-to-Head result between tied teams is the **primary tiebreaker**, followed by round differential / other standard metrics.
+* 2.2.9 **Tiebreakers:** Head-to-Head result between tied teams is the **primary tiebreaker**, followed by round differential / other standard metrics. This decides standings **inside a group**, including which team finishes first and which finishes second. Seed order **across groups** is set separately by Section 2.5.
 
 ### 2.3 Playoff Stage
 
 * 2.3.1 **Format:** 32-Team Double Elimination Bracket.
 * 2.3.2 **Composition:** 24 teams qualified from Group Stage + 8 top-seeded teams that received a Playoff bye.
 * 2.3.3 **Match Type:** Best-of-3 (BO3) for all playoff matches, Grand Final Best-of-5 (BO5).
-* 2.3.4 **Duration:** January 24 – February 28, 2027.
+* 2.3.4 **Duration:** January 27 – February 28, 2027.
 * 2.3.5 **Winner's Bracket Advantage:** Winner's Bracket champion begins Grand Final with a 1-0 map advantage.
-* 2.3.6 Reschedules permitted within each playoff round window with admin approval.
+* 2.3.6 Each playoff match is played on its **default day** unless both teams agree on another time inside the round window. Reschedules inside the window require admin approval.
 * 2.3.7 **Roster note:** Teams may make a maximum of **2 substitute roster changes total** during Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval; see Sections 1.3.5 and 1.4.1. Using an already registered substitute does not count toward this limit. Teams must field at least three players from their applicable fixed five-player reference roster for the entirety of every match.
 * 2.3.8 **Winner's Bracket Extended Windows:** Once the Playoffs are underway, the Losers Bracket plays every round while the Winner's Bracket takes rounds off. To give teams more scheduling room, the following Winner's Bracket matches may be played at any time through the end of the Losers Round that follows them, with admin approval:
-  * **WB Quarterfinals:** Saturday, January 30 – Thursday, February 4.
+  * **WB Quarterfinals:** Tuesday, February 2 – Sunday, February 7.
   * **WB Semifinals:** Monday, February 8 – Sunday, February 14.
   * **WB Final:** Monday, February 15 – Sunday, February 21.
   * The **WB Round of 32** and **WB Round of 16** do **not** receive extra time. Their losers drop straight into the next Losers Round, so those matches must be completed inside their normal windows.
-* 2.3.9 **Playoff Schedule:** All dates are 2027. Round windows below are the normal windows referenced in 2.3.6.
-  * WB Round of 32: Sunday, January 24 – Tuesday, January 26.
-  * WB Round of 16 + Losers Round 1: Wednesday, January 27 – Friday, January 29.
-  * WB Quarterfinals + Losers Round 2: Saturday, January 30 – Monday, February 1.
-    * WB Quarterfinals may be played through Thursday, February 4 (see 2.3.8).
-  * Losers Round 3: Tuesday, February 2 – Thursday, February 4.
-  * **Bye (NSTLGA East LAN): Friday, February 5 – Sunday, February 7.** No Crossfire matches are played on these dates.
-  * WB Semifinals + Losers Round 4: Monday, February 8 – Wednesday, February 10.
-    * WB Semifinals may be played through Sunday, February 14 (see 2.3.8).
-  * Losers Round 5: Thursday, February 11 – Sunday, February 14.
-  * WB Final + Losers Round 6: Monday, February 15 – Wednesday, February 17.
-    * WB Final may be played through Sunday, February 21 (see 2.3.8).
-  * Losers Round 7: Thursday, February 18 – Sunday, February 21.
-  * Losers Final: Monday, February 22 – Wednesday, February 24.
-  * **Reserve Day: Thursday, February 25.** Held in reserve for any match that could not be completed in its window, with admin approval.
-  * Grand Final (BO5): Friday, February 26 – Sunday, February 28.
+* 2.3.9 **Playoff Schedule:** All dates are 2027. Round windows below are the normal windows referenced in 2.3.6. Each match is played on its default day unless both teams agree on another time inside the window.
+
+  | Round | Window | Default Day |
+  |-------|--------|-------------|
+  | WB Round of 32 | Wednesday, January 27 – Friday, January 29 | Thursday, January 28 |
+  | WB Round of 16 + Losers Round 1 | Saturday, January 30 – Monday, February 1 | Sunday, January 31 |
+  | WB Quarterfinals + Losers Round 2 | Tuesday, February 2 – Thursday, February 4 | Wednesday, February 3 |
+  | Losers Round 3 | Friday, February 5 – Sunday, February 7 | Saturday, February 6 |
+  | WB Semifinals + Losers Round 4 | Monday, February 8 – Wednesday, February 10 | Tuesday, February 9 |
+  | Losers Round 5 | Thursday, February 11 – Sunday, February 14 | Saturday, February 13 |
+  | WB Final + Losers Round 6 | Monday, February 15 – Wednesday, February 17 | Tuesday, February 16 |
+  | Losers Round 7 | Thursday, February 18 – Sunday, February 21 | Saturday, February 20 |
+  | Losers Final | Monday, February 22 – Wednesday, February 24 | Tuesday, February 23 |
+  | **Reserve Day** | **Thursday, February 25** | — |
+  | Grand Final (BO5) | Friday, February 26 – Sunday, February 28 | Saturday, February 27 |
+
+  * **WB Quarterfinals** may be played through Sunday, February 7; **WB Semifinals** through Sunday, February 14; **WB Final** through Sunday, February 21 (see 2.3.8).
+  * **Reserve Day, Thursday, February 25,** is held in reserve for any match that could not be completed in its window, with admin approval.
 
 ### 2.4 Seeding and VRS
 
@@ -185,6 +192,27 @@
   4. Ties or teams without a comparable league record will be evaluated using documented competitive results. The basis for any such seeding decision will be published with the final seeding list.
 * 2.4.3 Remaining teams are distributed across the 12 groups using a snake-seeding pattern, so each group draws from a mix of seeding bands.
 * 2.4.4 Final seeding list will be publicly posted before Group Stage Round 1 begins.
+* 2.4.5 **Pre-season seed** means a team's position on the Section 2.4 seeding list as published before Group Stage Round 1. It is used as the final tiebreaker for Playoff seeding in Section 2.5.
+
+### 2.5 Playoff Seeding
+
+* 2.5.1 **Playoff Field:** 32 teams — the 8 Playoff bye teams, the 12 group winners, and the 12 group runners-up. Playoff seeds determine the WB Round of 32 pairings.
+* 2.5.2 **Seed Bands:**
+  1. **Seeds 1–8:** the 8 Playoff bye teams, ordered by pre-season seed (Section 2.4.5).
+  2. **Seeds 9–20:** the 12 group winners.
+  3. **Seeds 21–32:** the 12 group runners-up.
+* 2.5.3 Every group winner is seeded above every group runner-up. A runner-up with a better group-stage record than a group winner still receives the lower seed.
+* 2.5.4 **Ordering within a band:** Group winners are ranked against the other group winners, and runners-up against the other runners-up, using the following order:
+  1. Match wins.
+  2. Map difference.
+  3. Round difference.
+  4. Rounds won.
+  5. Pre-season seed (Section 2.4.5).
+  * 2.5.4.1 The head-to-head tiebreaker in Section 2.2.9 decides **group standings** — which team finishes first and which finishes second in its own group. The order above decides **Playoff seed order across groups**, where most teams have no head-to-head result against one another.
+* 2.5.5 **Bracket:** Standard pairing, top seed against bottom seed — 1 v 32, 2 v 31, 3 v 30, and so on through 16 v 17.
+* 2.5.6 **Group Separation:** Two teams from the same group are placed in **opposite halves** of the bracket, so they cannot meet again before the WB Final. If the standard pairing in 2.5.5 would place a group winner and its own group's runner-up in the same half, that runner-up is swapped with the nearest runner-up seed that resolves the conflict, and the swap is noted on the published bracket.
+* 2.5.7 **Publication:** Final group standings, Playoff seeds and the bracket are published within **24 hours** of the Group Stage ending, on Seeding Day (Tuesday, January 26, 2027).
+* 2.5.8 Once published, Playoff seeds and the bracket are final. Later disqualifications or withdrawals do not re-seed the bracket.
 
 ---
 
@@ -237,17 +265,17 @@
 
 ### 4.1 Match Scheduling
 
-* 4.1.1 **Group Stage:** Teams may play each group match at any time during the Group Stage window (January 6 – January 22, 2027). If the two teams cannot agree on a time, the match is played on the default day for its round; see Section 2.2.4.
+* 4.1.1 **Group Stage:** Teams may play each group match at any time during the Group Stage window (January 11 – January 25, 2027). If the two teams cannot agree on a time, the match is played on the default day for its round; see Section 2.2.4.
 * 4.1.2 **Default Match Time:** 8:00 PM EST.
 * 4.1.3 All times displayed in **Eastern Time (EST/EDT, as applicable)**.
 * 4.1.4 Matches must be scheduled and played between **12:00 PM and 2:00 AM Eastern Time the following morning**, unless otherwise approved by Crossfire administration. This daily scheduling window does not extend any round deadline or the tournament's announced end date.
-* 4.1.5 **Playoff Stage:** Matches are played within their round window. See Sections 2.3.8 and 2.3.9 for the extended Winner's Bracket windows, the February 5–7 bye, and the February 25 Reserve Day.
+* 4.1.5 **Playoff Stage:** Matches are played within their round window, on the default day for the round unless both teams agree on another time inside that window. See Sections 2.3.8 and 2.3.9 for the round windows, default days, the extended Winner's Bracket windows, and the February 25 Reserve Day.
 
 ### 4.2 Reschedules
 
 * 4.2.1 All reschedule requests must be sent via **match chat** in Discord server.
-* 4.2.2 **Group Stage:** Matches can be rescheduled up until the final day of the Group Stage with mutual team agreement. Matches displaced by another event or a conflict may be moved to the **Group Makeup Days, January 21–22**, with admin approval. All group matches must be complete by the end of January 22; see Section 2.2.6.
-* 4.2.3 **Playoff Stage:** Reschedules permitted within round window with **admin approval**. WB Quarterfinals, WB Semifinals, and the WB Final carry extended windows through **February 4, February 14, and February 21** respectively; see Section 2.3.8. The WB Round of 32 and WB Round of 16 carry no extension.
+* 4.2.2 **Group Stage:** Matches can be rescheduled up until the final day of the Group Stage with mutual team agreement. A match displaced by another event or a conflict may be moved to any later date inside the Group Stage window with admin approval. All group matches must be complete by the end of **Monday, January 25**; see Section 2.2.6.
+* 4.2.3 **Playoff Stage:** Reschedules permitted within round window with **admin approval**. WB Quarterfinals, WB Semifinals, and the WB Final carry extended windows through **February 7, February 14, and February 21** respectively; see Section 2.3.8. The WB Round of 32 and WB Round of 16 carry no extension.
 * 4.2.4 **Teams are prohibited from requesting any match rescheduling changes within five (5) hours of the scheduled match start time.**
 
 ### 4.3 Punctuality and Forfeits
@@ -454,7 +482,7 @@ A: Up to 68 teams. The top 8 VRS-seeded teams bye directly to the Playoffs; the 
 A: It scales with the number of registered teams: **$5,000** at 32–47 teams, **$7,500** at 48–67 teams, and **$12,000** at a complete 68-team field. The two lower tiers split 60/30/10 across the top three; the full-field tier pays six placements — $6,500 / $3,000 / $1,500 / $500 / $250 / $250. The tier locks in when registration closes and does not go down afterward; see Section 9.1.
 
 **Q: When do we have to play our group matches?**  
-A: Any time during the Group Stage window, January 6 – January 22, 2027. If you and your opponent cannot agree on a time, the match is played on the default day for its round (Jan 7, Jan 10, Jan 13, Jan 16, Jan 19 at 8:00 PM EST). Matches blocked by another event can move to the makeup days, January 21–22, with admin approval. Everything must be done by the end of January 22.
+A: Any time during the Group Stage window, January 11 – January 25, 2027. If you and your opponent cannot agree on a time, the match is played on the default day for its round (Jan 12, Jan 15, Jan 18, Jan 21, Jan 24 at 8:00 PM EST). A match blocked by another event can move to any later date inside the window with admin approval. Everything must be done by the end of Monday, January 25.
 
 **Q: Do all players need a FACEIT account?**  
 A: Yes. FACEIT AC is mandatory for every player.
@@ -475,10 +503,13 @@ A: The veto must start **30 minutes before** the scheduled match time. If your t
 A: No later than **five hours before** the scheduled match start time. Requests inside that five-hour window are not permitted; see Section 4.2.4.
 
 **Q: Why does the Winner's Bracket get extra time?**  
-A: In a double-elimination bracket the Losers Bracket plays every round while the Winner's Bracket takes rounds off. WB Quarterfinals, Semifinals and the Final may therefore be played any time through the end of the Losers Round that follows them. The WB Round of 32 and Round of 16 get no extension, because their losers drop straight into the next Losers Round.
+A: In a double-elimination bracket the Losers Bracket plays every round while the Winner's Bracket takes rounds off. WB Quarterfinals, Semifinals and the Final may therefore be played any time through the end of the Losers Round that follows them — February 7, February 14 and February 21 respectively. The WB Round of 32 and Round of 16 get no extension, because their losers drop straight into the next Losers Round.
 
-**Q: What happens February 5–7?**  
-A: No Crossfire matches are played. That window is a bye for the NSTLGA East LAN.
+**Q: How are Playoff seeds decided?**  
+A: The 8 bye teams take seeds 1–8 in pre-season seed order, the 12 group winners take seeds 9–20, and the 12 runners-up take seeds 21–32 — so every group winner is seeded above every runner-up. Inside each band, teams are ranked by match wins, then map difference, then round difference, then rounds won, then pre-season seed. The bracket is standard (1 v 32, 2 v 31, and so on), and two teams from the same group are split into opposite halves so they cannot meet again before the WB Final; see Section 2.5.
+
+**Q: When are the Playoff bracket and seeds published?**  
+A: Within 24 hours of the Group Stage ending, on Seeding Day — Tuesday, January 26. No matches are played that day.
 
 **Q: What is the Reserve Day?**  
 A: Thursday, February 25 is held open for any match that could not be completed in its own window, with admin approval.

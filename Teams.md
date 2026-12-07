@@ -2,7 +2,7 @@
 
 > **Seeding is not final yet.** This page is published in advance so teams can see exactly how Season 8 seeding and group assignments will be decided. Team names, VRS ranks, ESEA records, Playoff byes and group draws are filled in after registration closes and before Group Stage Round 1 begins.
 >
-> **Field:** 68 teams — 8 Playoff bye teams + 60 Group Stage teams across 12 groups of 5. The Group Stage runs January 6 – January 22, 2027. Seeding uses the fixed Valve Regional Standings (Americas) publication dated January 4, 2027.
+> **Field:** 68 teams — 8 Playoff bye teams + 60 Group Stage teams across 12 groups of 5. The Group Stage runs January 11 – January 25, 2027, and Playoff seeds and the bracket are published on Seeding Day, January 26, 2027. Seeding uses the fixed Valve Regional Standings (Americas) publication dated January 4, 2027.
 
 ---
 
@@ -235,7 +235,47 @@ This ensures balanced groups with mixed skill levels.
 
 - **Top 2 teams from each of the 12 groups** advance to the Playoffs — 24 qualifiers
 - They join the **8 Playoff bye teams** for a **32-team double-elimination bracket**
-- **Tiebreaker:** head-to-head result between tied teams is the primary tiebreaker, followed by round differential
+- **Group tiebreaker:** head-to-head result between tied teams is the primary tiebreaker, followed by round differential. This decides standings inside a group, including who finishes first and who finishes second
+
+---
+
+## Playoff Seeding
+
+**32 teams make the Playoffs.** Seeds decide who plays who in the WB Round of 32.
+
+### How teams qualify and where they start
+
+| Seeds | Teams | Ordered by |
+|-------|-------|------------|
+| **1 – 8** | The 8 Playoff bye teams (top 8 pre-season seeds, who skip the Group Stage) | Pre-season seed order |
+| **9 – 20** | The 12 group winners | Group-stage ranking below |
+| **21 – 32** | The 12 group runners-up | Group-stage ranking below |
+
+**Every group winner is seeded above every runner-up.** A runner-up with a better record than a group winner still gets the lower seed.
+
+### How teams are ranked within each tier
+
+Group winners are ranked against each other, and runners-up are ranked against each other. Ties are broken in this order:
+
+1. **Match wins**
+2. **Map difference**
+3. **Round difference**
+4. **Rounds won**
+5. **Pre-season seed**
+
+Head-to-head is not used here — it decides standings *inside* a group (see Advancement above), while this order decides seed position *across* groups, where most teams never played each other.
+
+### The bracket
+
+- Standard pairing, so the top seed plays the bottom seed: **1 v 32, 2 v 31, 3 v 30**, and so on through 16 v 17
+- Two teams from the **same group** are placed in **opposite halves** of the bracket. They cannot meet again before the WB Final
+- If the standard pairing would put a group winner and its own group's runner-up in the same half, that runner-up is swapped with the nearest runner-up seed that fixes it, and the swap is noted on the published bracket
+
+### Publication
+
+Final standings, seeds and the bracket are published within **24 hours** of the Group Stage ending — on **Seeding Day, Tuesday, January 26, 2027**, when no matches are played. Once published, seeds and the bracket are final.
+
+Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
 ---
 
@@ -300,4 +340,4 @@ For the latest team roster updates, changes, or withdrawals:
 
 © Crossfire Network LLC 2027 All Rights Reserved
 
-*Last Updated: December 6, 2026*
+*Last Updated: December 7, 2026*

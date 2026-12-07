@@ -1,6 +1,6 @@
 # Crossfire GG
 
-**Online Tier-2 CS2 Tournament** | January 6 – February 28, 2027
+**Online Tier-2 CS2 Tournament** | January 11 – February 28, 2027
 **VRS-Aligned Event.** Structured in alignment with Valve Regional Standings (VRS) integrity guidelines
 
 ---
@@ -24,7 +24,7 @@ CrossfireGG operates as an open-registration Tier-2 structured competition. **Se
 
 ### Key Information
 
-- **Season 8 Dates:** January 6 – February 28, 2027
+- **Season 8 Dates:** January 11 – February 28, 2027
 - **Game:** Counter-Strike 2 (CS2)
 - **Tournament Type:** Online Tier-2, VRS-Aligned, structured in alignment with Valve Regional Standings (VRS) integrity guidelines
 - **Region:** North America
@@ -125,27 +125,27 @@ CrossfireGG does not enforce a full roster lock during the group stage. Teams ma
 - **Format:** Round-Robin Group Stage
 - **Structure:** 12 Groups × 5 Teams (60 teams total; the 8 highest-seeded VRS teams bye directly to Playoffs and are not placed in a group)
 - **Match Type:** All matches are Best-of-3 (BO3)
-- **Duration:** Wednesday, January 6 – Friday, January 22, 2027
+- **Duration:** Monday, January 11 – Monday, January 25, 2027
 - **Matches per team:** 4. In a five-team round-robin, every team sits out one of the five rounds
 - **Advancement:** Top 2 teams from each group advance to Playoffs (24 qualifiers), joining the 8 bye teams for a 32-team Playoff field
 
 **Open Scheduling:** Teams may play each group match at any time during the Group Stage window. If the two teams cannot agree on a time, the match is played on its default day.
 
-**Default Round Days:**
+**Round Windows & Default Days:**
 
-| Round | Default Day |
-|-------|-------------|
-| Round 1 | Thursday, January 7 |
-| Round 2 | Sunday, January 10 |
-| Round 3 | Wednesday, January 13 |
-| Round 4 | Saturday, January 16 |
-| Round 5 | Tuesday, January 19 |
+| Round | Window | Default Day |
+|-------|--------|-------------|
+| Round 1 | Monday, January 11 – Wednesday, January 13 | Tuesday, January 12 |
+| Round 2 | Thursday, January 14 – Saturday, January 16 | Friday, January 15 |
+| Round 3 | Sunday, January 17 – Tuesday, January 19 | Monday, January 18 |
+| Round 4 | Wednesday, January 20 – Friday, January 22 | Thursday, January 21 |
+| Round 5 | Saturday, January 23 – Monday, January 25 | Sunday, January 24 |
 
 All default matches are at 8:00 PM EST.
 
-**Group Makeup Days:** If a group match cannot be played in its round window because of another event or a conflict, it may be moved to **Thursday, January 21** or **Friday, January 22** with admin approval. Every group match must be finished by the end of Friday, January 22.
+**Every group match must be finished by the end of Monday, January 25.**
 
-**No-Game Day:** **Saturday, January 23** is a no-game day, used to finalize group standings and Playoff seeding.
+**Seeding Day — No Games:** **Tuesday, January 26** is a no-game day, used to finalize group standings and Playoff seeding. Standings, seeds and the bracket are published within 24 hours of the Group Stage ending.
 
 ### Group Round-Robin Pattern
 
@@ -177,27 +177,24 @@ Full team-by-team seeding and group assignments are published in [Teams and Rank
 - **Field:** 24 teams qualify through the Group Stage (top 2 per group) + 8 top-seeded teams bye directly in
 - **Match Type:** All matches are Best-of-3 (BO3)
 - **Grand Final:** Best-of-5 (BO5). The Winner's Bracket Champion begins the Grand Final with a 1-0 map advantage
-- **Duration:** January 24 – February 28, 2027
-- Matches may be rescheduled within each round window with admin approval
+- **Duration:** January 27 – February 28, 2027
+- Each match is played on its **default day** unless both teams agree on another time inside the round window, with admin approval
 
 **Playoff Rounds:**
 
-| Round | Window |
-|-------|--------|
-| WB Round of 32 | Sunday, January 24 – Tuesday, January 26 |
-| WB Round of 16 + Losers Round 1 | Wednesday, January 27 – Friday, January 29 |
-| WB Quarterfinals + Losers Round 2 | Saturday, January 30 – Monday, February 1 |
-| Losers Round 3 | Tuesday, February 2 – Thursday, February 4 |
-| **Bye (NSTLGA East LAN)** | **Friday, February 5 – Sunday, February 7** |
-| WB Semifinals + Losers Round 4 | Monday, February 8 – Wednesday, February 10 |
-| Losers Round 5 | Thursday, February 11 – Sunday, February 14 |
-| WB Final + Losers Round 6 | Monday, February 15 – Wednesday, February 17 |
-| Losers Round 7 | Thursday, February 18 – Sunday, February 21 |
-| Losers Final | Monday, February 22 – Wednesday, February 24 |
-| **Reserve Day** | **Thursday, February 25** |
-| Grand Final (BO5) | Friday, February 26 – Sunday, February 28 |
-
-**Bye Week:** No Crossfire matches are played February 5–7 to accommodate the NSTLGA East LAN.
+| Round | Window | Default Day |
+|-------|--------|-------------|
+| WB Round of 32 | Wednesday, January 27 – Friday, January 29 | Thursday, January 28 |
+| WB Round of 16 + Losers Round 1 | Saturday, January 30 – Monday, February 1 | Sunday, January 31 |
+| WB Quarterfinals + Losers Round 2 | Tuesday, February 2 – Thursday, February 4 | Wednesday, February 3 |
+| Losers Round 3 | Friday, February 5 – Sunday, February 7 | Saturday, February 6 |
+| WB Semifinals + Losers Round 4 | Monday, February 8 – Wednesday, February 10 | Tuesday, February 9 |
+| Losers Round 5 | Thursday, February 11 – Sunday, February 14 | Saturday, February 13 |
+| WB Final + Losers Round 6 | Monday, February 15 – Wednesday, February 17 | Tuesday, February 16 |
+| Losers Round 7 | Thursday, February 18 – Sunday, February 21 | Saturday, February 20 |
+| Losers Final | Monday, February 22 – Wednesday, February 24 | Tuesday, February 23 |
+| **Reserve Day** | **Thursday, February 25** | — |
+| Grand Final (BO5) | Friday, February 26 – Sunday, February 28 | Saturday, February 27 |
 
 **Reserve Day:** Thursday, February 25 is held in reserve for any match that could not be completed in its window, with admin approval.
 
@@ -205,11 +202,39 @@ Full team-by-team seeding and group assignments are published in [Teams and Rank
 
 | Winner's Bracket Round | Extended Window |
 |------------------------|-----------------|
-| WB Quarterfinals | Saturday, January 30 – Thursday, February 4 |
+| WB Quarterfinals | Tuesday, February 2 – Sunday, February 7 |
 | WB Semifinals | Monday, February 8 – Sunday, February 14 |
 | WB Final | Monday, February 15 – Sunday, February 21 |
 
 The **WB Round of 32** and **WB Round of 16** do **not** receive extra time. Their losers drop straight into the next Losers Round, so those matches must be finished inside their normal windows.
+
+### Playoff Seeding
+
+32 teams make the Playoffs. Seeds decide the WB Round of 32 pairings.
+
+**How teams qualify and where they start:**
+
+| Seeds | Teams | Ordered by |
+|-------|-------|------------|
+| 1 – 8 | The 8 Playoff bye teams | Pre-season seed order |
+| 9 – 20 | The 12 group winners | Group-stage ranking below |
+| 21 – 32 | The 12 group runners-up | Group-stage ranking below |
+
+**Every group winner is seeded above every runner-up.** A runner-up with a better record than a group winner still receives the lower seed.
+
+**Ranking within a band.** Group winners are ranked against the other group winners, and runners-up against the other runners-up, broken in this order:
+
+1. Match wins
+2. Map difference
+3. Round difference
+4. Rounds won
+5. Pre-season seed
+
+**The bracket.** Standard pairing, top seed against bottom seed: 1 v 32, 2 v 31, 3 v 30, and so on through 16 v 17. Two teams from the same group are placed in **opposite halves** of the bracket, so they cannot meet again before the WB Final.
+
+**Publication.** Final standings, seeds and the bracket are published within **24 hours** of the Group Stage ending — on Seeding Day, Tuesday, January 26.
+
+Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
 ---
 
@@ -253,12 +278,10 @@ Teams are seeded based on their standing in the VRS Leaderboard (Americas), usin
 | At Signup Close | Prize Pool Tier Locked In and Announced |
 | **January 4, 2027** | VRS Publication Snapshot (fixed date used for all Season 8 seeding) |
 | After VRS Snapshot | Seeding, VRS Lookup, and Group Draws Published |
-| **January 6, 2027** | Group Stage Begins |
-| **January 19, 2027** | Group Stage Round 5 Default Day |
-| **January 21–22, 2027** | Group Makeup Days (admin approval; all group matches must be complete) |
-| **January 23, 2027** | No-Game Day (final standings and Playoff seeding) |
-| **January 24, 2027** | Playoffs Begin (WB Round of 32) |
-| **February 5–7, 2027** | Bye Week (NSTLGA East LAN) |
+| **January 11, 2027** | Group Stage Begins (Round 1 window opens) |
+| **January 25, 2027** | Group Stage Ends — all group matches must be complete |
+| **January 26, 2027** | Seeding Day (no games; final standings, Playoff seeds and bracket published) |
+| **January 27, 2027** | Playoffs Begin (WB Round of 32) |
 | **February 25, 2027** | Reserve Day |
 | **February 28, 2027** | Grand Finals & Tournament Conclusion |
 
@@ -299,6 +322,7 @@ Teams are seeded based on their standing in the VRS Leaderboard (Americas), usin
 ### Head-to-Head Tiebreaker
 
 - In the event of a tie in group standings, the head-to-head result between tied teams will be used as the **primary tiebreaker** before round differential
+- Head-to-head decides **standings inside a group**. Seed order **across groups** is set by the Playoff Seeding rules above, where most teams have no head-to-head result
 
 ### Demo Recording
 
@@ -338,13 +362,14 @@ Entry fee, platform, and match structure (BO3 throughout, BO5 Grand Final) are *
 
 ### Group Stage Scheduling
 
-- **New for Season 8:** teams may play each group match at any time inside the Group Stage window (January 6–22). Season 7 locked each round to a fixed three-day window. Default round days now act as a fallback when two teams cannot agree on a time.
-- **New for Season 8:** dedicated **Group Makeup Days** on January 21–22 for matches displaced by other events, and a **No-Game Day** on January 23 to finalize standings and seeding.
+- **New for Season 8:** teams may play each group match at any time inside the Group Stage window (January 11–25). Each round still carries a three-day window and a default day, which act as a fallback when two teams cannot agree on a time.
+- **New for Season 8:** a **Seeding Day** on January 26 with no games, used to finalize standings, publish Playoff seeds and release the bracket within 24 hours of the Group Stage ending.
 
 ### Playoff Scheduling
 
-- **New for Season 8:** a **bye week** on February 5–7 for the NSTLGA East LAN, and a **Reserve Day** on February 25.
+- **New for Season 8:** every playoff round carries a **default day** inside its window, so a match still has a fixed date if the two teams cannot agree on a time, plus a **Reserve Day** on February 25.
 - **Winner's Bracket extended windows** now run through the end of the Losers Round that follows each WB round, rather than to a single fixed calendar date as in Season 7. The WB Round of 32 and Round of 16 receive no extension, because their losers drop immediately into the next Losers Round.
+- **New for Season 8:** the **Playoff seeding rules are published in full in advance** — bye teams take seeds 1–8, group winners 9–20 and runners-up 21–32, with a five-step tiebreaker inside each band and same-group teams split into opposite halves of the bracket.
 
 ### Eligibility
 
