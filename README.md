@@ -32,8 +32,9 @@ CrossfireGG operates as an open-registration Tier-2 structured competition. **Se
 - **Teams:** 68 Teams (60 Group Stage Teams + 8 top-seeded teams receiving a Playoff bye, all determined through open registration)
 - **Entry Fee:** $200 per team
 - **Payment:** $200 per team, due immediately after registration submission
-- **Prize Pool:** **Scales with the number of registered teams** — $5,000 at 32+ teams, $7,500 at 48+ teams, $10,000 at 64+ teams. See [Prize Pool](#prize-pool)
-- **Registration Closes:** Rolling, once all 60 Group Stage slots are filled
+- **Prize Pool:** **Scales with the number of registered teams** — $5,000 at 32–47 teams, $7,500 at 48–67 teams, $10,000 at the full 68-team field. See [Prize Pool](#prize-pool)
+- **Registration Opens:** December 21, 2026, 8:00 PM EST
+- **Registration Closes:** January 3, 2027, or earlier if all 68 slots are filled first
 
 ---
 
@@ -43,11 +44,11 @@ CrossfireGG operates as an open-registration Tier-2 structured competition. **Se
 
 | Registered Teams | Prize Pool | 1st | 2nd | 3rd |
 |------------------|-----------|-----|-----|-----|
-| 32 or more | **$5,000 USD** | $3,000 | $1,500 | $500 |
-| 48 or more | **$7,500 USD** | $4,500 | $2,250 | $750 |
-| 64 or more | **$10,000 USD** | $6,000 | $3,000 | $1,000 |
+| 32 – 47 | **$5,000 USD** | $3,000 | $1,500 | $500 |
+| 48 – 67 | **$7,500 USD** | $4,500 | $2,250 | $750 |
+| 68 (full field) | **$10,000 USD** | $6,000 | $3,000 | $1,000 |
 
-- Each tier is a **minimum threshold**. A team count that reaches a threshold but not the next one is paid at the threshold it reached — 50 registered teams pay out at the 48-team tier of $7,500.
+- A team count that falls between tiers is paid at the lower tier it reached — 50 registered teams pay out at the $7,500 tier. The full **$10,000** requires a complete **68-team** field.
 - The prize pool **does not decrease** after the tier is locked in. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
 - If fewer than 32 teams complete registration, the prize pool will be announced by administration before Group Stage Round 1.
 - Every tier uses the same **60% / 30% / 10%** split across 1st, 2nd, and 3rd place.
@@ -62,7 +63,7 @@ CrossfireGG does not enforce a full roster lock during the group stage. Teams ma
 
 ### VRS-Matched Teams
 
-- Must field at least three (3) of the five players listed on their matched VRS roster in the Season 8 VRS publication snapshot for the entirety of every match, including Playoffs.
+- Must field at least three (3) of the five players listed on their matched VRS roster in the **January 4, 2027 publication** for the entirety of every match, including Playoffs.
 - Any three of those five players may satisfy this requirement. The same three players are not required across matches.
 - Must maintain at least three of those snapshot players on their official tournament roster throughout the tournament. Falling below three results in disqualification.
 - These requirements remain in effect regardless of any approved roster changes or substitutions.
@@ -95,7 +96,7 @@ CrossfireGG does not enforce a full roster lock during the group stage. Teams ma
 
 ## Seeding Integrity Policy
 
-- VRS matching uses a single fixed VRS publication snapshot, announced before signups close. At least three registered starters must appear on the matched VRS roster.
+- VRS matching uses the fixed **January 4, 2027** VRS publication. At least three registered starters must appear on the matched VRS roster.
 - VRS-matched teams must field at least three players from that matched five-player VRS roster throughout every match.
 - Non-VRS teams must field at least three of their five original registered starters throughout every match.
 - The qualifying three players may differ between matches.
@@ -203,13 +204,13 @@ The **WB Round of 32** and **WB Round of 16** do **not** receive extra time. The
 
 ### Open Registration
 
-- **All teams enter via open registration.** Any eligible North American team may register until all 60 Group Stage slots are filled
+- **All teams enter via open registration.** Any eligible North American team may register until all 68 slots are filled, and no later than January 3, 2027
 - **No Direct VRS Invites.** VRS standings are used only as a transparent reference for competitive seeding within an open registration format; the top 8 seeds bye to Playoffs as a result of that seeding, not as an invitation
 - All current VRS-ranked teams are confirmed eligible to register
 
 ### VRS Seeding Priority
 
-Teams are seeded based on their standing in the VRS Leaderboard (Americas), using a single fixed publication snapshot announced before signups close:
+Teams are seeded based on their standing in the VRS Leaderboard (Americas), using the fixed publication dated **January 4, 2027**:
 
 1. **VRS-matched teams** receive seeding priority based on their VRS rank (seeding priority does NOT mean invitation status). A team is VRS-matched when 3 or more of its signed-up **Starters** (substitutes are not counted) share a core with an official VRS-ranked roster.
 2. **Non-VRS teams** are seeded by ESEA League Division and season record.
@@ -232,12 +233,13 @@ Teams are seeded based on their standing in the VRS Leaderboard (Americas), usin
 
 | Date | Milestone |
 |------|-----------|
-| _TBA_ | Tournament Announced |
-| _TBA_ | VRS Publication Snapshot (fixed date used for all Season 8 seeding) |
-| _TBA_ | Signups Open |
-| Rolling | Signups Close once all 60 Group Stage slots are filled (no fixed close date) |
+| **December 7, 2026** | Tournament Announced |
+| **December 21, 2026, 8:00 PM EST** | Signups Open |
+| Rolling | Signups Close early once all 68 slots are filled |
+| **January 3, 2027** | Hard Signup Deadline (signups close on this date regardless of remaining slots) |
 | At Signup Close | Prize Pool Tier Locked In and Announced |
-| After Signups Close | Seeding, VRS Lookup, and Group Draws Published |
+| **January 4, 2027** | VRS Publication Snapshot (fixed date used for all Season 8 seeding) |
+| After VRS Snapshot | Seeding, VRS Lookup, and Group Draws Published |
 | **January 6, 2027** | Group Stage Begins |
 | **January 19, 2027** | Group Stage Round 5 Default Day |
 | **January 21–22, 2027** | Group Makeup Days (admin approval; all group matches must be complete) |
@@ -319,7 +321,7 @@ Entry fee, platform, and match structure (BO3 throughout, BO5 Grand Final) are *
 ### Prize Pool
 
 - **Season 7:** flat $10,000 regardless of how many teams registered.
-- **Season 8:** the prize pool **scales with the number of registered teams** — $5,000 at 32+, $7,500 at 48+, $10,000 at 64+ — locked in at registration close and never reduced afterward. The 60/30/10 split across the top three places is unchanged.
+- **Season 8:** the prize pool **scales with the number of registered teams** — $5,000 at 32–47, $7,500 at 48–67, and the full $10,000 at a complete 68-team field — locked in at registration close and never reduced afterward. The 60/30/10 split across the top three places is unchanged.
 
 ### Group Stage Scheduling
 

@@ -65,7 +65,7 @@
 ### 1.1 Registration Payment/Fee
 
 * 1.1.1 All teams must register through the official Crossfire registration form.
-* 1.1.2 Crossfire GG Season 8 is a VRS-aligned event. Eligible North American teams may register until slots are filled.
+* 1.1.2 Crossfire GG Season 8 is a VRS-aligned event. Eligible North American teams may register until all 68 slots are filled, and no later than January 3, 2027.
 * 1.1.3 Entry fee is **$200 per team**. Entry fees are **non-refundable** for any reason unless otherwise stated by Crossfire administration.
 * 1.1.4 Payment is **due immediately after registration submission** via the official payment method. Teams failing to pay the entry fee may be removed from the tournament.
 * 1.1.5 Upon registration completion, ownership of the team slot is assigned to the designated team captain.
@@ -74,7 +74,7 @@
 ### 1.2 Roster Submission Guidelines
 
 * 1.2.1 During registration, teams must submit five starting players and designate a team captain from that starting lineup.
-  * 1.2.1.1 **Five-player reference roster:** For Non-VRS teams, this consists of their five original registered starters. For VRS-matched teams, this consists of the five players listed on their matched VRS roster in the Season 8 VRS publication snapshot. Teams must field at least three players from their applicable reference roster for the entirety of every match, including Playoffs. The qualifying three may differ between matches; teams do not designate three fixed core players.
+  * 1.2.1.1 **Five-player reference roster:** For Non-VRS teams, this consists of their five original registered starters. For VRS-matched teams, this consists of the five players listed on their matched VRS roster in the **January 4, 2027 publication**. Teams must field at least three players from their applicable reference roster for the entirety of every match, including Playoffs. The qualifying three may differ between matches; teams do not designate three fixed core players.
   * 1.2.1.2 Team captains may request a captain role transfer at any time, but the new captain must be a registered player on the team's official roster.
 * 1.2.2 Teams must provide complete roster information including all player names, Steam IDs, and FACEIT profiles.
 * 1.2.3 All teams must meet eligibility requirements:
@@ -87,7 +87,7 @@
 ### 1.3 Roster Limitations
 
 * 1.3.1 Maximum roster size: **8 players total** (5 starters, 2 substitutes, 1 coach).
-* 1.3.2 **Non-VRS teams** must field at least three of their five original registered starters. **VRS-matched teams** must field at least three of the five players listed on their matched VRS roster in the Season 8 VRS publication snapshot. This requirement applies for the entirety of every match, including Playoffs.
+* 1.3.2 **Non-VRS teams** must field at least three of their five original registered starters. **VRS-matched teams** must field at least three of the five players listed on their matched VRS roster in the **January 4, 2027 publication**. This requirement applies for the entirety of every match, including Playoffs.
 * 1.3.3 **Team coaches are permitted to substitute** as players, provided they are listed on the official roster prior to match start and meet all eligibility requirements.
 * 1.3.4 **No multi-accounting** is allowed. Violations result in immediate disqualification.
 * 1.3.5 **Roster changes:**
@@ -95,7 +95,7 @@
   * **Playoff Stage:** Teams may make a maximum of **2 substitute roster changes total per team** across the Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval. Each replacement of one player in either substitute slot counts as one change. Replacing both substitute players counts as two changes.
   * Using a substitute who is already registered on the official roster **does not count as a substitute roster change**.
   * The applicable five-player reference roster remains fixed throughout the tournament. Any three of those five players may satisfy the match requirement; the same three are not required across matches.
-  * **VRS-matched teams** must maintain at least three players from their matched Season 8 VRS snapshot roster on their official tournament roster throughout the tournament and field at least three of those five players for the entirety of every match. Falling below three snapshot players on the official roster results in disqualification. Approved roster changes and substitutions do not waive these requirements.
+  * **VRS-matched teams** must maintain at least three players from their matched **January 4, 2027** VRS roster on their official tournament roster throughout the tournament and field at least three of those five players for the entirety of every match. Falling below three snapshot players on the official roster results in disqualification. Approved roster changes and substitutions do not waive these requirements.
   * No roster change may cause a team to fall below the residency requirement in Section 1.2.3.
 
 ### 1.4 Substitutions
@@ -176,8 +176,8 @@
 
 ### 2.4 Seeding and VRS
 
-* 2.4.1 Seeding will incorporate Valve Regional Standings (VRS) as a priority for VRS-eligible teams, using a single fixed VRS publication snapshot announced before signups close.
-  * 2.4.1.1 A team is VRS-matched when at least three of its five registered starters appear on the same five-player roster in the Season 8 VRS publication snapshot. Substitutes are not counted for initial VRS matching. That matched five-player VRS roster becomes the team's fixed reference roster for the match requirements in Section 1.2.1.1.
+* 2.4.1 Seeding will incorporate Valve Regional Standings (VRS) as a priority for VRS-eligible teams, using the fixed VRS publication dated **January 4, 2027**.
+  * 2.4.1.1 A team is VRS-matched when at least three of its five registered starters appear on the same five-player roster in the **January 4, 2027 VRS publication**. Substitutes are not counted for initial VRS matching. That matched five-player VRS roster becomes the team's fixed reference roster for the match requirements in Section 1.2.1.1.
 * 2.4.2 **Seeding Priority:**
   1. Teams with VRS ranking seeded first by VRS rank. The top 8 VRS-seeded teams receive a bye directly to the Playoffs and do not play the Group Stage.
   2. Remaining teams seeded by their North American ESEA League division in the following order: **ECL > Advanced > Main > Intermediate > Open9-10 > Open1-8 > New Team**.
@@ -412,11 +412,11 @@
 
   | Registered Teams | Prize Pool | 1st | 2nd | 3rd |
   |------------------|-----------|-----|-----|-----|
-  | 32 or more | **$5,000 USD** | $3,000 | $1,500 | $500 |
-  | 48 or more | **$7,500 USD** | $4,500 | $2,250 | $750 |
-  | 64 or more | **$10,000 USD** | $6,000 | $3,000 | $1,000 |
+  | 32 – 47 | **$5,000 USD** | $3,000 | $1,500 | $500 |
+  | 48 – 67 | **$7,500 USD** | $4,500 | $2,250 | $750 |
+  | 68 (full field) | **$10,000 USD** | $6,000 | $3,000 | $1,000 |
 
-* 9.1.2 Each tier is a **minimum threshold**. A team count that reaches a threshold but not the next one is paid at the threshold it reached. For example, 50 registered teams pay out at the 48-team tier of $7,500.
+* 9.1.2 A team count that falls between tiers is paid at the lower tier it reached. For example, 50 registered teams pay out at the $7,500 tier. The full **$10,000** prize pool requires a complete **68-team** field.
 * 9.1.3 The prize pool does not decrease after the tier is locked in. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
 * 9.1.4 If fewer than 32 teams complete registration, Crossfire administration will announce the prize pool before Group Stage Round 1.
 * 9.1.5 Every tier is distributed on the same **60% / 30% / 10%** split across 1st, 2nd, and 3rd place.
@@ -440,7 +440,7 @@
 A: Up to 68 teams. The top 8 VRS-seeded teams bye directly to the Playoffs; the remaining 60 are drawn into **12 groups of 5**. Each group plays a round-robin across five rounds, so every team plays four matches and sits out one round. The top 2 from each group advance, joining the 8 bye teams for a 32-team double-elimination bracket.
 
 **Q: How big is the prize pool?**  
-A: It scales with the number of registered teams: **$5,000** at 32+ teams, **$7,500** at 48+ teams, and **$10,000** at 64+ teams, each split 60/30/10 across the top three. The tier locks in when registration closes and does not go down afterward; see Section 9.1.
+A: It scales with the number of registered teams: **$5,000** at 32–47 teams, **$7,500** at 48–67 teams, and the full **$10,000** at a complete 68-team field, each split 60/30/10 across the top three. The tier locks in when registration closes and does not go down afterward; see Section 9.1.
 
 **Q: When do we have to play our group matches?**  
 A: Any time during the Group Stage window, January 6 – January 22, 2027. If you and your opponent cannot agree on a time, the match is played on the default day for its round (Jan 7, Jan 10, Jan 13, Jan 16, Jan 19 at 8:00 PM EST). Matches blocked by another event can move to the makeup days, January 21–22, with admin approval. Everything must be done by the end of January 22.
@@ -452,7 +452,7 @@ A: Yes. FACEIT AC is mandatory for every player.
 A: No. **Three of your five starters** must reside in North America, per the countries and territories listed in Section 1.2.3. The VAC/platform-ban and FACEIT Anti-Cheat requirements still apply to every player on the roster.
 
 **Q: How does VRS affect seeding?**  
-A: VRS-matched teams are seeded first, based on a single fixed Valve Regional Standings publication snapshot announced before signups close; the top 8 receive a bye directly to Playoffs. This is a seeding outcome of open registration, not an invitation.
+A: VRS-matched teams are seeded first, based on the fixed Valve Regional Standings publication dated **January 4, 2027**; the top 8 receive a bye directly to Playoffs. This is a seeding outcome of open registration, not an invitation.
 
 **Q: How are teams without a VRS ranking seeded?**  
 A: By North American league division in the order **ECL > Advanced > Main > Intermediate > Open9-10 > Open1-8 > New Team**, followed by league win/loss record and documented competitive results; see Section 2.4.
@@ -479,7 +479,7 @@ A: Yes. Teams may make a maximum of **2 substitute roster changes total** across
 A: No. The limit applies to changes to the substitute roster slots, not the number of matches played by an already registered substitute. Every lineup must still satisfy the applicable three-of-five requirement. Substitutions during a match or between maps require a verifiable emergency and admin approval.
 
 **Q: What counts as my team's "Core"?**  
-A: For Non-VRS teams, the reference roster is their five original registered starters. For VRS-matched teams, it is the five players listed on their matched VRS roster in the Season 8 VRS publication snapshot. Teams must field at least three players from the applicable five for the entirety of every match, including Playoffs. The qualifying three may differ between matches.
+A: For Non-VRS teams, the reference roster is their five original registered starters. For VRS-matched teams, it is the five players listed on their matched VRS roster in the **January 4, 2027 publication**. Teams must field at least three players from the applicable five for the entirety of every match, including Playoffs. The qualifying three may differ between matches.
 
 **Q: How does the Grand Final veto work?**  
 A: **Ban → Ban → Pick → Pick → Pick → Pick.** The remaining unpicked map is awarded to the Upper Bracket winner as its automatic map advantage and is not played. The Upper Bracket winner starts the series 1–0, and the four picked maps are played in selection order until a team reaches 3 total map wins.

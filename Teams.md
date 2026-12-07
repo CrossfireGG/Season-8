@@ -2,13 +2,13 @@
 
 > **Seeding is not final yet.** This page is published in advance so teams can see exactly how Season 8 seeding and group assignments will be decided. Team names, VRS ranks, ESEA records, Playoff byes and group draws are filled in after registration closes and before Group Stage Round 1 begins.
 >
-> **Field:** 68 teams — 8 Playoff bye teams + 60 Group Stage teams across 12 groups of 5. The Group Stage runs January 6 – January 22, 2027. Seeding uses a single fixed Valve Regional Standings (Americas) publication snapshot, announced before signups close.
+> **Field:** 68 teams — 8 Playoff bye teams + 60 Group Stage teams across 12 groups of 5. The Group Stage runs January 6 – January 22, 2027. Seeding uses the fixed Valve Regional Standings (Americas) publication dated January 4, 2027.
 
 ---
 
 ## VRS Seeded Teams
 
-Teams are ranked according to the Valve Regional Standings (Americas) publication snapshot used for Season 8 seeding, matched to each team's signed-up Season 8 roster (3+ shared Starters = VRS-eligible).
+Teams are ranked according to the Valve Regional Standings (Americas) publication dated January 4, 2027, matched to each team's signed-up Season 8 roster (3+ shared Starters = VRS-eligible).
 
 | Seed | VRS Rank | Team Name |
 |------|----------|-----------|
@@ -69,7 +69,7 @@ Remaining teams are seeded based on **ESEA League Division and the most recent c
 
 ### Roster Policy (see [README](README.md) and [Rules](Rules.md) for full detail)
 
-- Each team has a fixed **five-player reference roster**: for Non-VRS teams, their five original registered starters; for VRS-matched teams, the five players on their matched roster in the Season 8 VRS publication snapshot
+- Each team has a fixed **five-player reference roster**: for Non-VRS teams, their five original registered starters; for VRS-matched teams, the five players on their matched roster in the **January 4, 2027** VRS publication
 - Teams must field at least **three of those five** for the entirety of every match, including Playoffs. The qualifying three may differ between matches; teams do not designate three fixed core players
 - Up to **2 substitute roster changes total** per team are permitted during Playoffs, limited to the Sub 1 / Sub 2 slots and subject to admin approval
 - **New for Season 8:** a **majority of the starting lineup (3 of 5) must reside in North America**, rather than every player. VAC/platform-ban and FACEIT Anti-Cheat requirements apply to every player
@@ -264,11 +264,11 @@ This ensures balanced groups with mixed skill levels.
 
 The VRS (Valve Regional Standings) leaderboard is the official ranking system used for competitive Counter-Strike 2.
 
-**Snapshot Date:** _To be announced._ A single fixed publication snapshot is used for all Season 8 seeding and for the VRS reference rosters described in [Rules.md, Section 1.2.1.1](Rules.md#12-roster-submission-guidelines).
+**Snapshot Date:** January 4, 2027. This single fixed publication is used for all Season 8 seeding and for the VRS reference rosters described in [Rules.md, Section 1.2.1.1](Rules.md#12-roster-submission-guidelines).
 
 ### Prize Pool Tier
 
-The Season 8 prize pool scales with the number of registered teams — $5,000 at 32+, $7,500 at 48+, $10,000 at 64+. The tier is locked in at registration close and announced before Round 1. See [Prize Pool](README.md#prize-pool).
+The Season 8 prize pool scales with the number of registered teams — $5,000 at 32–47, $7,500 at 48–67, and the full $10,000 at a complete 68-team field. The tier is locked in at registration close and announced before Round 1. See [Prize Pool](README.md#prize-pool).
 
 ### Team Status Updates
 
