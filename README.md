@@ -389,7 +389,7 @@ Teams are seeded based on their standing in the VRS Leaderboard (Americas), usin
 
 ### Tournament Administration
 
-- **Primary Rulebook:** Will be published in `🚨┃info` on Discord before the season begins, and posted to GitHub under **Rules.md**: [Rules](https://github.com/CrossfireGG/Season-8/blob/main/Rules.md)
+- **Primary Rulebook:** Will be published in `📖┃season-8-info` on Discord before the season begins, and posted to GitHub under **Rules.md**: [Rules](https://github.com/CrossfireGG/Season-8/blob/main/Rules.md)
 - Tournament administration retains final authority on disputes
 - Admin decisions are **final and confidential**
 - CrossfireGG reserves the right to adjudicate on any issue not explicitly addressed by the rules
