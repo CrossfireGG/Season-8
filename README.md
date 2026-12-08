@@ -7,8 +7,8 @@
 
 ## Quick Links
 
-- **Season 8 Registration:** Join the [Discord](https://discord.gg/PczPADKPvf), then go to `#season-8-info`
-- **Entry Fee Payment:** Posted in `#season-8-info` on Discord
+- **Season 8 Registration:** Join the [Discord](https://discord.gg/PczPADKPvf), then go to `📖┃season-8-info`
+- **Entry Fee Payment:** Posted in `📖┃season-8-info` on Discord
 - **Discord:** [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)
 - **Twitter (X):** [@PlayCrossFireGG](https://x.com/PlayCrossFireGG)
 - **Twitch:** [PlayCrossFire](https://www.twitch.tv/PlayCrossFire)
@@ -33,7 +33,7 @@ CrossfireGG operates as an open-registration Tier-2 structured competition. **Se
 - **Entry Fee:** $200 per team
 - **Payment:** $200 per team, due immediately after registration submission
 - **Prize Pool:** **$10,000** at a 56-team field, **$12,000** at a 68-team field. See [Prize Pool](#prize-pool)
-- **How to Sign Up:** Join the [Crossfire GG Discord](https://discord.gg/PczPADKPvf) and go to `#season-8-info` — all registration is handled there
+- **How to Sign Up:** Join the [Crossfire GG Discord](https://discord.gg/PczPADKPvf) and go to `📖┃season-8-info` — all registration is handled there
 - **Registration Opens:** December 21, 2026, 8:00 PM EST
 - **Registration Closes:** January 6, 2027, 11:59 PM EST — or earlier if all 68 slots are filled first
 
@@ -290,7 +290,7 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 **Registration runs through Discord.** There is no separate signup site — to enter Season 8 a team must be in the Crossfire GG Discord.
 
 1. **Join the Discord:** [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)
-2. **Go to `#season-8-info`.** The registration form, the entry-fee payment method, and every signup announcement are posted in that channel
+2. **Go to `📖┃season-8-info`.** The registration form, the entry-fee payment method, and every signup announcement are posted in that channel
 3. **Submit the registration form** with your full roster, then pay the **$200** entry fee immediately. A slot is only held once registration **and** payment are complete
 4. **Request your team role** in `🙋┃role-request` so your captain gets access to match chat
 
@@ -298,7 +298,7 @@ Signups open **December 21, 2026 at 8:00 PM EST** and close **January 6, 2027 at
 
 ### Open Registration
 
-- **All teams enter via open registration.** Any eligible North American team may register through `#season-8-info` in the official Discord until all 68 slots are filled, and no later than **January 6, 2027, 11:59 PM EST**. The field is then set at 68 teams if every slot filled, or 56 teams if it did not; see [Field Size](#field-size-56-or-68-teams)
+- **All teams enter via open registration.** Any eligible North American team may register through `📖┃season-8-info` in the official Discord until all 68 slots are filled, and no later than **January 6, 2027, 11:59 PM EST**. The field is then set at 68 teams if every slot filled, or 56 teams if it did not; see [Field Size](#field-size-56-or-68-teams)
 - **No Direct VRS Invites.** VRS standings are used only as a transparent reference for competitive seeding within an open registration format; the top 8 seeds bye to Playoffs as a result of that seeding, not as an invitation
 - All current VRS-ranked teams are confirmed eligible to register
 
@@ -328,7 +328,7 @@ Teams are seeded based on their standing in the VRS Leaderboard (Americas), usin
 | Date | Milestone |
 |------|-----------|
 | **December 7, 2026** | Tournament Announced |
-| **December 21, 2026, 8:00 PM EST** | Signups Open in Discord `#season-8-info` |
+| **December 21, 2026, 8:00 PM EST** | Signups Open in Discord `📖┃season-8-info` |
 | Rolling | Signups Close early once all 68 slots are filled |
 | **January 4, 2027** | VRS Publication Snapshot (fixed date used for all Season 8 seeding) |
 | **January 6, 2027, 11:59 PM EST** | Hard Signup Deadline (signups close at this time regardless of remaining slots) |

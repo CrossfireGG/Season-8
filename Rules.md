@@ -66,9 +66,9 @@
 ### 1.1 Registration Payment/Fee
 
 * 1.1.1 All teams must register through the official Crossfire registration form.
-  * 1.1.1.1 Registration is handled entirely through the official Crossfire GG Discord ([discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)). To sign up, a team must join the Discord and go to the **`#season-8-info`** channel, where the registration form, the entry-fee payment method and all signup announcements are posted.
-  * 1.1.1.2 A registration submitted outside `#season-8-info` is not valid and does not hold a slot.
-* 1.1.2 Crossfire GG Season 8 is a VRS-aligned event. Eligible North American teams may register through `#season-8-info` in the official Discord until all 68 slots are filled, and no later than **January 6, 2027, 11:59 PM EST**.
+  * 1.1.1.1 Registration is handled entirely through the official Crossfire GG Discord ([discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)). To sign up, a team must join the Discord and go to the **`📖┃season-8-info`** channel, where the registration form, the entry-fee payment method and all signup announcements are posted.
+  * 1.1.1.2 A registration submitted outside `📖┃season-8-info` is not valid and does not hold a slot.
+* 1.1.2 Crossfire GG Season 8 is a VRS-aligned event. Eligible North American teams may register through `📖┃season-8-info` in the official Discord until all 68 slots are filled, and no later than **January 6, 2027, 11:59 PM EST**.
 * 1.1.3 Entry fee is **$200 per team**. Entry fees are **non-refundable** for any reason unless otherwise stated by Crossfire administration.
 * 1.1.4 Payment is **due immediately after registration submission** via the official payment method. Teams failing to pay the entry fee may be removed from the tournament.
 * 1.1.5 Upon registration completion, ownership of the team slot is assigned to the designated team captain.
@@ -533,7 +533,7 @@ A: By North American league division in the order **ECL > Advanced > Main > Inte
 A: The veto must start **30 minutes before** the scheduled match time. If your team is not there, maps are banned and picked at random on your behalf; see Section 3.4.2.
 
 **Q: How do we sign up?**  
-A: Join the official Crossfire GG Discord at [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf) and go to **`#season-8-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the **$200** entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
+A: Join the official Crossfire GG Discord at [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf) and go to **`📖┃season-8-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the **$200** entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
 
 **Q: When does registration close?**  
 A: **January 6, 2027 at 11:59 PM EST**, or earlier if all 68 slots fill first. The field size (56 or 68) and the prize pool are locked in and announced at that point, and seeding and the group draws are published before Round 1 opens on January 8.
