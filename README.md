@@ -1,6 +1,6 @@
 # Crossfire GG
 
-**Online Tier-2 CS2 Tournament** | January 11 – February 28, 2027
+**Online Tier-2 CS2 Tournament** | January 8 – February 28, 2027
 **VRS-Aligned Event.** Structured in alignment with Valve Regional Standings (VRS) integrity guidelines
 
 ---
@@ -24,33 +24,62 @@ CrossfireGG operates as an open-registration Tier-2 structured competition. **Se
 
 ### Key Information
 
-- **Season 8 Dates:** January 11 – February 28, 2027
+- **Season 8 Dates:** January 8 – February 28, 2027
 - **Game:** Counter-Strike 2 (CS2)
 - **Tournament Type:** Online Tier-2, VRS-Aligned, structured in alignment with Valve Regional Standings (VRS) integrity guidelines
 - **Region:** North America
 - **Location:** Online (FACEIT)
-- **Teams:** 68 Teams (60 Group Stage Teams + 8 top-seeded teams receiving a Playoff bye, all determined through open registration)
+- **Teams:** **56 or 68 teams** — 8 top-seeded teams receive a Playoff bye, and the remaining 48 (56-team field) or 60 (68-team field) play the Group Stage. All determined through open registration. See [Field Size](#field-size-56-or-68-teams)
 - **Entry Fee:** $200 per team
 - **Payment:** $200 per team, due immediately after registration submission
-- **Prize Pool:** **Scales with the number of registered teams** — $5,000 at 32–47 teams, $7,500 at 48–67 teams, $12,000 paid across six placements at the full 68-team field. See [Prize Pool](#prize-pool)
+- **Prize Pool:** **$10,000** at a 56-team field, **$12,000** at a 68-team field. See [Prize Pool](#prize-pool)
 - **Registration Opens:** December 21, 2026, 8:00 PM EST
-- **Registration Closes:** January 3, 2027, or earlier if all 68 slots are filled first
+- **Registration Closes:** January 6, 2027, 11:59 PM EST — or earlier if all 68 slots are filled first
+
+---
+
+## Field Size: 56 or 68 Teams
+
+**Season 8 is played at exactly one of two field sizes. There is no field size in between.**
+
+| Field | Playoff Byes | Group Stage Teams | Group Format | Group Rounds | Prize Pool |
+|-------|--------------|-------------------|--------------|--------------|-----------|
+| **68 teams** | 8 | 60 | 12 groups × 5 teams | 5 | **$12,000** |
+| **56 teams** | 8 | 48 | 12 groups × 4 teams | 3 | **$10,000** |
+
+Both field sizes advance the **top 2 teams from each of the 12 groups** (24 qualifiers) and join them to the 8 bye teams for the same **32-team Playoff bracket**. The Playoff schedule is identical at either size.
+
+**How the field size is decided:**
+
+- Registration stays open until all **68** slots are filled, and no later than **January 6, 2027, 11:59 PM EST**.
+- If all 68 slots are filled and paid, the field is **68 teams**.
+- If registration closes with fewer than 68 paid teams, the field is set at **56 teams**.
+- Slots are filled in the order teams complete registration **and** payment. If the field is set at 56, any team beyond the 56th is placed on a **reserve list** and has its entry fee refunded. Reserve teams are brought in, in order, to replace withdrawals before the group draw is published.
+- If fewer than 56 teams complete registration and payment, Crossfire administration will announce the field size and prize pool before Group Stage Round 1.
+
+The field size, the group format and the prize pool are **locked in and announced when registration closes**.
 
 ---
 
 ## Prize Pool
 
-**The Season 8 prize pool scales with the number of teams that complete registration and payment.** The tier is locked in when registration closes and is announced before Group Stage Round 1.
+**The Season 8 prize pool is set by the field size,** locked in when registration closes and announced before Group Stage Round 1.
 
-| Registered Teams | Prize Pool | Distribution |
-|------------------|-----------|--------------|
-| 32 – 47 | **$5,000 USD** | Top 3, 60/30/10 — $3,000 / $1,500 / $500 |
-| 48 – 67 | **$7,500 USD** | Top 3, 60/30/10 — $4,500 / $2,250 / $750 |
-| 68 (full field) | **$12,000 USD** | Top 6 — see below |
+| Field | Prize Pool | Distribution |
+|-------|-----------|--------------|
+| **56 teams** | **$10,000 USD** | Top 3 — see below |
+| **68 teams** | **$12,000 USD** | Top 6 — see below |
 
-### Full 68-Team Field — $12,000 Distribution
+### 56-Team Field — $10,000 Distribution
 
-When the complete 68-team field registers, the prize pool is paid across six placements:
+| Placement | Payout |
+|-----------|--------|
+| 1st | **$6,000** |
+| 2nd | $3,000 |
+| 3rd | $1,000 |
+| **Total** | **$10,000** |
+
+### 68-Team Field — $12,000 Distribution
 
 | Placement | Payout |
 |-----------|--------|
@@ -61,10 +90,9 @@ When the complete 68-team field registers, the prize pool is paid across six pla
 | 5th–6th | $250 each |
 | **Total** | **$12,000** |
 
-- A team count that falls between tiers is paid at the lower tier it reached — 50 registered teams pay out at the $7,500 tier. The full **$12,000** requires a complete **68-team** field.
-- The prize pool **does not decrease** after the tier is locked in. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
-- If fewer than 32 teams complete registration, the prize pool will be announced by administration before Group Stage Round 1.
-- The $5,000 and $7,500 tiers use a **60% / 30% / 10%** split across the top three. The full-field $12,000 tier uses the six-placement table above instead.
+- There is no prize tier between the two. The **$12,000** pool requires a complete **68-team** field; any smaller field that still reaches 56 teams pays **$10,000**.
+- The prize pool **does not decrease** after it is locked in. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
+- If fewer than 56 teams complete registration, the prize pool will be announced by administration before Group Stage Round 1.
 
 Full prize terms, including payout method and timelines, are in [Rules.md, Section 9](Rules.md#9-prizes).
 
@@ -123,33 +151,41 @@ CrossfireGG does not enforce a full roster lock during the group stage. Teams ma
 ### Group Stage
 
 - **Format:** Round-Robin Group Stage
-- **Structure:** 12 Groups × 5 Teams (60 teams total; the 8 highest-seeded VRS teams bye directly to Playoffs and are not placed in a group)
+- **Structure:** set by the field size — **12 Groups × 5 Teams** (60 teams) at a 68-team field, or **12 Groups × 4 Teams** (48 teams) at a 56-team field. At either size the 8 highest-seeded VRS teams bye directly to Playoffs and are not placed in a group
 - **Match Type:** All matches are Best-of-3 (BO3)
-- **Duration:** Monday, January 11 – Monday, January 25, 2027
-- **Matches per team:** 4. In a five-team round-robin, every team sits out one of the five rounds
-- **Advancement:** Top 2 teams from each group advance to Playoffs (24 qualifiers), joining the 8 bye teams for a 32-team Playoff field
+- **Duration:** Friday, January 8 – Friday, January 22, 2027 at a 68-team field; Friday, January 8 – Saturday, January 16, 2027 at a 56-team field
+- **Matches per team:** 4 at a 68-team field (five rounds, every team sits out one of them); 3 at a 56-team field (three rounds, no byes)
+- **Advancement:** Top 2 teams from each group advance to Playoffs (24 qualifiers), joining the 8 bye teams for a 32-team Playoff field — the same at either field size
 
-**Open Scheduling:** Teams may play each group match at any time during the Group Stage window. If the two teams cannot agree on a time, the match is played on its default day.
+**Open Scheduling:** Teams may play each group match at any time during the Group Stage window. If the two teams cannot agree on a time, the match is played on its default day — the middle day of the round's three-day window. All default matches are at 8:00 PM EST.
 
-**Round Windows & Default Days:**
+#### 68-Team Field — Five Rounds, January 8 – 22
 
 | Round | Window | Default Day |
 |-------|--------|-------------|
-| Round 1 | Monday, January 11 – Wednesday, January 13 | Tuesday, January 12 |
-| Round 2 | Thursday, January 14 – Saturday, January 16 | Friday, January 15 |
-| Round 3 | Sunday, January 17 – Tuesday, January 19 | Monday, January 18 |
-| Round 4 | Wednesday, January 20 – Friday, January 22 | Thursday, January 21 |
-| Round 5 | Saturday, January 23 – Monday, January 25 | Sunday, January 24 |
+| Round 1 | Friday, January 8 – Sunday, January 10 | Saturday, January 9 |
+| Round 2 | Monday, January 11 – Wednesday, January 13 | Tuesday, January 12 |
+| Round 3 | Thursday, January 14 – Saturday, January 16 | Friday, January 15 |
+| Round 4 | Sunday, January 17 – Tuesday, January 19 | Monday, January 18 |
+| Round 5 | Wednesday, January 20 – Friday, January 22 | Thursday, January 21 |
 
-All default matches are at 8:00 PM EST.
+**Every group match must be finished by the end of Friday, January 22.**
 
-**Every group match must be finished by the end of Monday, January 25.**
+#### 56-Team Field — Three Rounds, January 8 – 16
 
-**Seeding Day — No Games:** **Tuesday, January 26** is a no-game day, used to finalize group standings and Playoff seeding. Standings, seeds and the bracket are published within 24 hours of the Group Stage ending.
+| Round | Window | Default Day |
+|-------|--------|-------------|
+| Round 1 | Friday, January 8 – Sunday, January 10 | Saturday, January 9 |
+| Round 2 | Monday, January 11 – Wednesday, January 13 | Tuesday, January 12 |
+| Round 3 | Thursday, January 14 – Saturday, January 16 | Friday, January 15 |
+
+**Every group match must be finished by the end of Saturday, January 16.** **Sunday, January 17 – Friday, January 22** is then a **break with no scheduled matches**, leading into Seeding Day.
+
+**Seeding Day — No Games:** **Saturday, January 23** is a no-game day at either field size, used to finalize group standings and Playoff seeding. Standings, seeds and the bracket are published within 24 hours of the Group Stage ending.
 
 ### Group Round-Robin Pattern
 
-Each group is drawn with five seed positions (1–5). Matches follow the rotation below, so each team plays four matches and sits out exactly one round:
+**68-team field — five teams per group.** Each group is drawn with five seed positions (1–5). Matches follow the rotation below, so each team plays four matches and sits out exactly one round:
 
 | Round | Matches | Bye |
 |-------|---------|-----|
@@ -158,6 +194,14 @@ Each group is drawn with five seed positions (1–5). Matches follow the rotatio
 | Round 3 | 2 v 5, 3 v 4 | Seed 1 |
 | Round 4 | 5 v 3, 1 v 2 | Seed 4 |
 | Round 5 | 3 v 1, 4 v 5 | Seed 2 |
+
+**56-team field — four teams per group.** Each group is drawn with four seed positions (1–4). Every team plays all three rounds, and there are no bye rounds:
+
+| Round | Matches |
+|-------|---------|
+| Round 1 | 1 v 4, 2 v 3 |
+| Round 2 | 3 v 4, 1 v 2 |
+| Round 3 | 2 v 4, 1 v 3 |
 
 ### Seeding Method
 
@@ -177,22 +221,22 @@ Full team-by-team seeding and group assignments are published in [Teams and Rank
 - **Field:** 24 teams qualify through the Group Stage (top 2 per group) + 8 top-seeded teams bye directly in
 - **Match Type:** All matches are Best-of-3 (BO3)
 - **Grand Final:** Best-of-5 (BO5). The Winner's Bracket Champion begins the Grand Final with a 1-0 map advantage
-- **Duration:** January 27 – February 28, 2027
+- **Duration:** January 24 – February 28, 2027 (identical at either field size)
 - Each match is played on its **default day** unless both teams agree on another time inside the round window, with admin approval
 
 **Playoff Rounds:**
 
 | Round | Window | Default Day |
 |-------|--------|-------------|
-| WB Round of 32 | Wednesday, January 27 – Friday, January 29 | Thursday, January 28 |
-| WB Round of 16 + Losers Round 1 | Saturday, January 30 – Monday, February 1 | Sunday, January 31 |
-| WB Quarterfinals + Losers Round 2 | Tuesday, February 2 – Thursday, February 4 | Wednesday, February 3 |
-| Losers Round 3 | Friday, February 5 – Sunday, February 7 | Saturday, February 6 |
-| WB Semifinals + Losers Round 4 | Monday, February 8 – Wednesday, February 10 | Tuesday, February 9 |
-| Losers Round 5 | Thursday, February 11 – Sunday, February 14 | Saturday, February 13 |
-| WB Final + Losers Round 6 | Monday, February 15 – Wednesday, February 17 | Tuesday, February 16 |
-| Losers Round 7 | Thursday, February 18 – Sunday, February 21 | Saturday, February 20 |
-| Losers Final | Monday, February 22 – Wednesday, February 24 | Tuesday, February 23 |
+| WB Round of 32 | Sunday, January 24 – Tuesday, January 26 | Monday, January 25 |
+| WB Round of 16 + Losers Round 1 | Wednesday, January 27 – Saturday, January 30 | Friday, January 29 |
+| WB Quarterfinals + Losers Round 2 | Sunday, January 31 – Tuesday, February 2 | Monday, February 1 |
+| Losers Round 3 | Wednesday, February 3 – Friday, February 5 | Thursday, February 4 |
+| WB Semifinals + Losers Round 4 | Saturday, February 6 – Monday, February 8 | Sunday, February 7 |
+| Losers Round 5 | Tuesday, February 9 – Friday, February 12 | Thursday, February 11 |
+| WB Final + Losers Round 6 | Saturday, February 13 – Tuesday, February 16 | Monday, February 15 |
+| Losers Round 7 | Wednesday, February 17 – Saturday, February 20 | Friday, February 19 |
+| Losers Final | Sunday, February 21 – Wednesday, February 24 | Tuesday, February 23 |
 | **Reserve Day** | **Thursday, February 25** | — |
 | Grand Final (BO5) | Friday, February 26 – Sunday, February 28 | Saturday, February 27 |
 
@@ -202,9 +246,9 @@ Full team-by-team seeding and group assignments are published in [Teams and Rank
 
 | Winner's Bracket Round | Extended Window |
 |------------------------|-----------------|
-| WB Quarterfinals | Tuesday, February 2 – Sunday, February 7 |
-| WB Semifinals | Monday, February 8 – Sunday, February 14 |
-| WB Final | Monday, February 15 – Sunday, February 21 |
+| WB Quarterfinals | Sunday, January 31 – Friday, February 5 |
+| WB Semifinals | Saturday, February 6 – Friday, February 12 |
+| WB Final | Saturday, February 13 – Saturday, February 20 |
 
 The **WB Round of 32** and **WB Round of 16** do **not** receive extra time. Their losers drop straight into the next Losers Round, so those matches must be finished inside their normal windows.
 
@@ -232,7 +276,7 @@ The **WB Round of 32** and **WB Round of 16** do **not** receive extra time. The
 
 **The bracket.** Standard pairing, top seed against bottom seed: 1 v 32, 2 v 31, 3 v 30, and so on through 16 v 17. Two teams from the same group are placed in **opposite halves** of the bracket, so they cannot meet again before the WB Final.
 
-**Publication.** Final standings, seeds and the bracket are published within **24 hours** of the Group Stage ending — on Seeding Day, Tuesday, January 26.
+**Publication.** Final standings, seeds and the bracket are published within **24 hours** of the Group Stage ending — on Seeding Day, Saturday, January 23. This is unchanged at either field size.
 
 Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
@@ -242,7 +286,7 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
 ### Open Registration
 
-- **All teams enter via open registration.** Any eligible North American team may register until all 68 slots are filled, and no later than January 3, 2027
+- **All teams enter via open registration.** Any eligible North American team may register until all 68 slots are filled, and no later than **January 6, 2027, 11:59 PM EST**. The field is then set at 68 teams if every slot filled, or 56 teams if it did not; see [Field Size](#field-size-56-or-68-teams)
 - **No Direct VRS Invites.** VRS standings are used only as a transparent reference for competitive seeding within an open registration format; the top 8 seeds bye to Playoffs as a result of that seeding, not as an invitation
 - All current VRS-ranked teams are confirmed eligible to register
 
@@ -274,14 +318,15 @@ Teams are seeded based on their standing in the VRS Leaderboard (Americas), usin
 | **December 7, 2026** | Tournament Announced |
 | **December 21, 2026, 8:00 PM EST** | Signups Open |
 | Rolling | Signups Close early once all 68 slots are filled |
-| **January 3, 2027** | Hard Signup Deadline (signups close on this date regardless of remaining slots) |
-| At Signup Close | Prize Pool Tier Locked In and Announced |
 | **January 4, 2027** | VRS Publication Snapshot (fixed date used for all Season 8 seeding) |
-| After VRS Snapshot | Seeding, VRS Lookup, and Group Draws Published |
-| **January 11, 2027** | Group Stage Begins (Round 1 window opens) |
-| **January 25, 2027** | Group Stage Ends — all group matches must be complete |
-| **January 26, 2027** | Seeding Day (no games; final standings, Playoff seeds and bracket published) |
-| **January 27, 2027** | Playoffs Begin (WB Round of 32) |
+| **January 6, 2027, 11:59 PM EST** | Hard Signup Deadline (signups close at this time regardless of remaining slots) |
+| At Signup Close | Field Size (56 or 68) and Prize Pool Locked In and Announced |
+| **January 7, 2027** | Seeding, VRS Lookup, and Group Draws Published |
+| **January 8, 2027** | Group Stage Begins (Round 1 window opens) |
+| **January 16, 2027** | Group Stage Ends at a 56-team field — break through January 22 |
+| **January 22, 2027** | Group Stage Ends at a 68-team field |
+| **January 23, 2027** | Seeding Day (no games; final standings, Playoff seeds and bracket published) |
+| **January 24, 2027** | Playoffs Begin (WB Round of 32) |
 | **February 25, 2027** | Reserve Day |
 | **February 28, 2027** | Grand Finals & Tournament Conclusion |
 
@@ -353,17 +398,17 @@ Entry fee, platform, and match structure (BO3 throughout, BO5 Grand Final) are *
 ### Field Size & Group Format
 
 - **Season 7:** 56 teams. 48 Group Stage teams in 12 groups of 4, three rounds, top 2 advancing.
-- **Season 8:** 68 teams. 60 Group Stage teams in **12 groups of 5**, **five rounds**, top 2 advancing. In a five-team round-robin each team plays four matches and sits out one round.
+- **Season 8:** **either 56 or 68 teams, decided at registration close, with nothing in between.** At 68 teams the Group Stage expands to 60 teams in **12 groups of 5** across **five rounds**, where each team plays four matches and sits out one. At 56 teams the Group Stage is the Season 7 structure — 48 teams in 12 groups of 4 across three rounds. Either way the top 2 per group advance into the same 32-team bracket.
 
 ### Prize Pool
 
-- **Season 7:** flat $10,000 regardless of how many teams registered, paid to the top three.
-- **Season 8:** the prize pool **scales with the number of registered teams** — $5,000 at 32–47, $7,500 at 48–67, and **$12,000** at a complete 68-team field — locked in at registration close and never reduced afterward. The full-field tier also pays **six placements** instead of three, down to 5th–6th at $250 each.
+- **Season 7:** flat $10,000 regardless of how many teams registered, paid to the top three — $6,000 / $3,000 / $1,000.
+- **Season 8:** the prize pool is **set by the field size** and locked in at registration close. A 56-team field pays the same **$10,000** across the same top three as Season 7. A 68-team field pays **$12,000** across **six placements**, down to 5th–6th at $250 each. The pool is never reduced after it is announced.
 
 ### Group Stage Scheduling
 
-- **New for Season 8:** teams may play each group match at any time inside the Group Stage window (January 11–25). Each round still carries a three-day window and a default day, which act as a fallback when two teams cannot agree on a time.
-- **New for Season 8:** a **Seeding Day** on January 26 with no games, used to finalize standings, publish Playoff seeds and release the bracket within 24 hours of the Group Stage ending.
+- **New for Season 8:** teams may play each group match at any time inside the Group Stage window. Each round still carries a three-day window and a default day (its middle day), which act as a fallback when two teams cannot agree on a time.
+- **New for Season 8:** a **Seeding Day** on January 23 with no games, used to finalize standings, publish Playoff seeds and release the bracket within 24 hours of the Group Stage ending. At a 56-team field the Group Stage ends on January 16, and January 17–22 is a break before Seeding Day.
 
 ### Playoff Scheduling
 

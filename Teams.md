@@ -2,7 +2,9 @@
 
 > **Seeding is not final yet.** This page is published in advance so teams can see exactly how Season 8 seeding and group assignments will be decided. Team names, VRS ranks, ESEA records, Playoff byes and group draws are filled in after registration closes and before Group Stage Round 1 begins.
 >
-> **Field:** 68 teams — 8 Playoff bye teams + 60 Group Stage teams across 12 groups of 5. The Group Stage runs January 11 – January 25, 2027, and Playoff seeds and the bracket are published on Seeding Day, January 26, 2027. Seeding uses the fixed Valve Regional Standings (Americas) publication dated January 4, 2027.
+> **Field:** **56 or 68 teams**, decided when registration closes on January 6, 2027, with nothing in between. At **68 teams** the field is 8 Playoff bye teams + 60 Group Stage teams across 12 groups of 5, and the Group Stage runs January 8 – 22. At **56 teams** it is the same 8 Playoff bye teams + 48 Group Stage teams across 12 groups of 4, and the Group Stage runs January 8 – 16. Either way the top 2 per group advance into the same 32-team bracket, and Playoff seeds and the bracket are published on Seeding Day, January 23, 2027.
+>
+> Seeding uses the fixed Valve Regional Standings (Americas) publication dated January 4, 2027.
 
 ---
 
@@ -48,7 +50,7 @@ Remaining teams are seeded based on **ESEA League Division and the most recent c
 
 | Seed | Team Name | ESEA Division | Record |
 |------|-----------|---------------|--------|
-| 9 – 68 | _Published after registration closes_ | _TBD_ | _TBD_ |
+| 9 – 56 or 9 – 68 | _Published after registration closes_ | _TBD_ | _TBD_ |
 
 ---
 
@@ -82,13 +84,16 @@ To ensure **fair play and competitive integrity** for all participants, seeding 
 
 ## Group Stage Distribution
 
-**60 Teams** (the top 8 seeds receive a bye directly to Playoffs) are divided into **12 Groups** of **5 Teams** each.
+The Group Stage field depends on the field size. The top 8 seeds receive a bye directly to Playoffs at either size and are not placed in a group.
 
-Each group plays a round-robin across five rounds. Because groups hold five teams, every team plays **four matches** and sits out exactly one round.
+| Field | Group Stage Teams | Groups | Rounds | Matches per team |
+|-------|-------------------|--------|--------|------------------|
+| **68 teams** | 60 | 12 × 5 | 5 (one is a bye) | 4 |
+| **56 teams** | 48 | 12 × 4 | 3 (no byes) | 3 |
 
 ### Group Round-Robin Pattern
 
-Seed positions 1–5 within each group follow this rotation:
+**68-team field — seed positions 1–5** within each group follow this rotation, so each team plays four matches and sits out exactly one round:
 
 | Round | Matches | Bye |
 |-------|---------|-----|
@@ -98,9 +103,19 @@ Seed positions 1–5 within each group follow this rotation:
 | Round 4 | 5 v 3, 1 v 2 | Seed 4 |
 | Round 5 | 3 v 1, 4 v 5 | Seed 2 |
 
+**56-team field — seed positions 1–4** within each group follow this rotation, with every team playing all three rounds:
+
+| Round | Matches |
+|-------|---------|
+| Round 1 | 1 v 4, 2 v 3 |
+| Round 2 | 3 v 4, 1 v 2 |
+| Round 3 | 2 v 4, 1 v 3 |
+
 ### Group Assignments
 
 _Group draws are published after registration closes. The 12 groups below are filled in at that time._
+
+_**Position 5 exists only at a 68-team field.** At a 56-team field each group holds four teams and position 5 is removed._
 
 #### **Group A**
 
@@ -225,7 +240,7 @@ _Group draws are published after registration closes. The 12 groups below are fi
 **Seeding Method:**
 
 - Seeds 1-8 (all VRS-seeded) bye directly to Playoffs and are not placed in a group
-- Remaining seeds are distributed across the 12 groups using a snake-seeding pattern in 5 rounds of 12 (Group A→L, then L→A, then A→L, then L→A, then A→L), so each group gets one team from each seeding band
+- Remaining seeds are distributed across the 12 groups using a snake-seeding pattern, alternating direction each pass (Group A→L, then L→A, and so on), so each group gets one team from each seeding band. That is **five** passes of 12 at a 68-team field (60 teams) and **four** passes of 12 at a 56-team field (48 teams)
 
 This ensures balanced groups with mixed skill levels.
 
@@ -273,7 +288,7 @@ Head-to-head is not used here — it decides standings *inside* a group (see Adv
 
 ### Publication
 
-Final standings, seeds and the bracket are published within **24 hours** of the Group Stage ending — on **Seeding Day, Tuesday, January 26, 2027**, when no matches are played. Once published, seeds and the bracket are final.
+Final standings, seeds and the bracket are published within **24 hours** of the Group Stage ending — on **Seeding Day, Saturday, January 23, 2027**, when no matches are played. This is the same at either field size. Once published, seeds and the bracket are final.
 
 Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
@@ -304,11 +319,11 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
 The VRS (Valve Regional Standings) leaderboard is the official ranking system used for competitive Counter-Strike 2.
 
-**Snapshot Date:** January 4, 2027. This single fixed publication is used for all Season 8 seeding and for the VRS reference rosters described in [Rules.md, Section 1.2.1.1](Rules.md#12-roster-submission-guidelines).
+**Snapshot Date:** January 4, 2027, taken before registration closes on January 6. This single fixed publication is used for all Season 8 seeding and for the VRS reference rosters described in [Rules.md, Section 1.2.1.1](Rules.md#12-roster-submission-guidelines).
 
 ### Prize Pool Tier
 
-The Season 8 prize pool scales with the number of registered teams — $5,000 at 32–47, $7,500 at 48–67, and $12,000 at a complete 68-team field, which pays six placements rather than three. The tier is locked in at registration close and announced before Round 1. See [Prize Pool](README.md#prize-pool).
+The Season 8 prize pool is set by the field size — **$10,000** at a 56-team field, paid $6,000 / $3,000 / $1,000 across the top three, or **$12,000** at a 68-team field, paid across six placements. There is nothing in between. The pool is locked in at registration close and announced before Round 1. See [Prize Pool](README.md#prize-pool).
 
 ### Team Status Updates
 
